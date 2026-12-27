@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: wisecow
+spec:
+  selector:
+    app: wisecow             # send traffic to pods with this label
+  ports:
+    - port: 80               # the Service's own port
+      targetPort: 4499       # the pod's port
