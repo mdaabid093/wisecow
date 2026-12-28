@@ -27,5 +27,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/<your-username>/wisecow:latest
-            ghcr.io/<your-username>/wisecow:${{ github.sha }}
+            ghcr.io/mdaabid093/wisecow:latest
+            ghcr.io/mdaabid093/wisecow:${{ github.sha }}
