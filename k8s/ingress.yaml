@@ -7,7 +7,7 @@ spec:
   tls:
     - hosts:
         - wisecow.local
-      secretName: wisecow-tls    # holds the certificate and key
+      secretName: wisecow-tls    
   rules:
     - host: wisecow.local
       http:
