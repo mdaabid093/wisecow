@@ -4,7 +4,7 @@ metadata:
   name: wisecow
 spec:
   selector:
-    app: wisecow             # send traffic to pods with this label
+    app: wisecow             
   ports:
-    - port: 80               # the Service's own port
-      targetPort: 4499       # the pod's port
+    - port: 80              
+      targetPort: 4499      
