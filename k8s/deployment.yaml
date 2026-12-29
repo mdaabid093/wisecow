@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: ghcr.io/mdaabid093/wisecow:bce3c41916c7cb49ff7f61137e501ff87b3eda31
+          image: ghcr.io/mdaabid093/wisecow:653549f391a8308481e95db8fec60cfb2b3a4ad2
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
